@@ -10,3 +10,5 @@ https://iboysoft.com/es/wiki/macos.html
 https://www.seidor.com/blog/versiones-android
 ## Versiones de iOS
 https://www.adslzone.net/reportajes/software/que-es-ios/
+## Sistemas Operativos móviles
+https://www.profesionalreview.com/2022/08/06/sistemas-operativos-moviles/
