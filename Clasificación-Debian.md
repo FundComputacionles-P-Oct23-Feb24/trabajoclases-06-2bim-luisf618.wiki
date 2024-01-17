@@ -1,0 +1,1 @@
+![Cuadro sinóptico de Debian](https://github.com/FundComputacionles-P-Oct23-Feb24/trabajoclases-06-2bim-luisf618/blob/main/ClasificacionDebian.jpeg?raw=true)
