@@ -1,0 +1,1 @@
+![Cuadro sinóptico de Ubuntu](https://github.com/FundComputacionles-P-Oct23-Feb24/trabajoclases-06-2bim-luisf618/blob/main/ClasificacionUbuntu.jpeg?raw=true)
