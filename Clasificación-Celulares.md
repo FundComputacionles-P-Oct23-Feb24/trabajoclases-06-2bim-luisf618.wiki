@@ -1,0 +1,1 @@
+![Cuadro sinóptico de Sistemas Operativos de celulares](https://github.com/FundComputacionles-P-Oct23-Feb24/trabajoclases-06-2bim-luisf618/blob/main/ClasificacionCelulares.jpeg?raw=true)
