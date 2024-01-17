@@ -1,0 +1,1 @@
+![Cuadro sinóptico de Android](https://github.com/FundComputacionles-P-Oct23-Feb24/trabajoclases-06-2bim-luisf618/blob/main/ClasificacionAndroid.jpeg?raw=true)
