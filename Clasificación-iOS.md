@@ -1,0 +1,1 @@
+![Cuadro sinóptico de iOS](https://github.com/FundComputacionles-P-Oct23-Feb24/trabajoclases-06-2bim-luisf618/blob/main/ClasificacioniOS%20(1).jpeg?raw=true)
